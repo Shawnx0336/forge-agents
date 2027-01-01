@@ -1,5 +1,5 @@
-:HL["/forge-agents/_next/static/chunks/2jpc6t39am0ur.css","style"]
-:HL["/forge-agents/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/2jpc6t39am0ur.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"waitlist-thanks","h":96,"c":"$Q2"}]]
-0:{"b":"fwhPLc_a_9yjtBNwk-_C6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yWpLiSJuz0Z1MZw-uNFl3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

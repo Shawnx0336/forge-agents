@@ -1,4 +1,6 @@
 User-Agent: *
 Allow: /
-Disallow: /forge-agents/thanks
-Disallow: /forge-agents/waitlist-thanks
+Disallow: /thanks
+Disallow: /waitlist-thanks
+
+Sitemap: https://agentsforgehq.com/sitemap.xml
